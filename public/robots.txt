@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /private
+
+Sitemap: https://rangeen-shop.com/sitemap.xml
+
+# Crawl delay to prevent overloading
+Crawl-delay: 1
